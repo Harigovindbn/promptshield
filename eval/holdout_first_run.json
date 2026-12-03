@@ -1,0 +1,514 @@
+{
+  "prompts": 240,
+  "entities": 448,
+  "overall": {
+    "tp": 411,
+    "fp": 34,
+    "fn": 37,
+    "precision": 0.9236,
+    "recall": 0.9174,
+    "f1": 0.9205
+  },
+  "leak_rate": 0.0491,
+  "leaked_entities": 22,
+  "roundtrip_exact": "240/240",
+  "per_type": {
+    "PERSON": {
+      "tp": 215,
+      "fp": 34,
+      "fn": 25,
+      "support": 240,
+      "precision": 0.8635,
+      "recall": 0.8958,
+      "f1": 0.8793
+    },
+    "EMAIL": {
+      "tp": 48,
+      "fp": 0,
+      "fn": 0,
+      "support": 48,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "PHONE": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 4,
+      "support": 56,
+      "precision": 1.0,
+      "recall": 0.9286,
+      "f1": 0.963
+    },
+    "CARD": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "support": 24,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "NATIONAL_ID": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "API_KEY": {
+      "tp": 32,
+      "fp": 0,
+      "fn": 8,
+      "support": 40,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889
+    }
+  },
+  "latency_ms": {
+    "median": 0.632,
+    "p95": 1.126,
+    "max": 1.604
+  },
+  "misses": [
+    {
+      "id": "holdout-0000",
+      "type": "PERSON",
+      "text": "Azlan Al Falasi",
+      "context": "hey can u check why Azlan Al Falasi's refund hasnt gone thru? her"
+    },
+    {
+      "id": "holdout-0021",
+      "type": "PERSON",
+      "text": "George Teo",
+      "context": "Tell George Teo that build v5.15.1 passed and"
+    },
+    {
+      "id": "holdout-0028",
+      "type": "PERSON",
+      "text": "Patrick",
+      "context": "alls to +971-4-904-0313 go to Patrick."
+    },
+    {
+      "id": "holdout-0030",
+      "type": "PERSON",
+      "text": "Dmitri Saab",
+      "context": "hey can u check why Dmitri Saab's refund hasnt gone thru? her"
+    },
+    {
+      "id": "holdout-0040",
+      "type": "PERSON",
+      "text": "Majid Subramanian",
+      "context": "I spoke to Majid Subramanian today, she said to email shai"
+    },
+    {
+      "id": "holdout-0048",
+      "type": "API_KEY",
+      "text": "nNSE#BRsvzf!C5hp",
+      "context": "The JWT nNSE#BRsvzf!C5hp expired. How do I refresh it "
+    },
+    {
+      "id": "holdout-0051",
+      "type": "PERSON",
+      "text": "Valentina Chua",
+      "context": "Tell Valentina Chua that build Python 3.13 passed"
+    },
+    {
+      "id": "holdout-0055",
+      "type": "API_KEY",
+      "text": "MSfW#YmYv2E!9297",
+      "context": "The GitLab token MSfW#YmYv2E!9297 is in our CI logs. Write the "
+    },
+    {
+      "id": "holdout-0059",
+      "type": "API_KEY",
+      "text": "xo4H#BILPqw!duWz",
+      "context": "password=xo4H#BILPqw!duWz is printed in the logs of Sal"
+    },
+    {
+      "id": "holdout-0060",
+      "type": "PERSON",
+      "text": "Maitha Hao Bhat",
+      "context": "hey can u check why Maitha Hao Bhat's refund hasnt gone thru? her"
+    },
+    {
+      "id": "holdout-0081",
+      "type": "PERSON",
+      "text": "Jia Azlan Rao",
+      "context": "Tell Jia Azlan Rao that build Python 3.8 passed "
+    },
+    {
+      "id": "holdout-0085",
+      "type": "API_KEY",
+      "text": "6QCr#piebLV!AEp9",
+      "context": "The GitLab token 6QCr#piebLV!AEp9 is in our CI logs. Write the "
+    },
+    {
+      "id": "holdout-0090",
+      "type": "PERSON",
+      "text": "Moza Firdaus Clarke",
+      "context": "hey can u check why Moza Firdaus Clarke's refund hasnt gone thru? her"
+    },
+    {
+      "id": "holdout-0108",
+      "type": "API_KEY",
+      "text": "27BJ#4zGCKz!1iZH",
+      "context": "The JWT 27BJ#4zGCKz!1iZH expired. How do I refresh it "
+    },
+    {
+      "id": "holdout-0111",
+      "type": "PERSON",
+      "text": "Swathi Okafor",
+      "context": "Tell Swathi Okafor that build v1.20.4 passed and"
+    },
+    {
+      "id": "holdout-0115",
+      "type": "API_KEY",
+      "text": "b7LL#559zVV!VuQk",
+      "context": "The GitLab token b7LL#559zVV!VuQk is in our CI logs. Write the "
+    },
+    {
+      "id": "holdout-0120",
+      "type": "PERSON",
+      "text": "Yara Rao",
+      "context": "hey can u check why Yara Rao's refund hasnt gone thru? her"
+    },
+    {
+      "id": "holdout-0122",
+      "type": "PERSON",
+      "text": "Patrick Ivanova",
+      "context": "nto a sentence: {\"customer\": \"Patrick Ivanova\", \"email\": \"rukhsana_rao@outl"
+    },
+    {
+      "id": "holdout-0126",
+      "type": "PERSON",
+      "text": "Firdaus Khoury",
+      "context": "Firdaus Khoury asked whether we can push the"
+    },
+    {
+      "id": "holdout-0138",
+      "type": "API_KEY",
+      "text": "fWow#U2iETr!P3A2",
+      "context": "The JWT fWow#U2iETr!P3A2 expired. How do I refresh it "
+    },
+    {
+      "id": "holdout-0141",
+      "type": "PERSON",
+      "text": "Pooja Bhat",
+      "context": "Tell Pooja Bhat that build Python 3.10 passed"
+    },
+    {
+      "id": "holdout-0150",
+      "type": "PERSON",
+      "text": "Mateo Joshi",
+      "context": "hey can u check why Mateo Joshi's refund hasnt gone thru? her"
+    },
+    {
+      "id": "holdout-0150",
+      "type": "PHONE",
+      "text": "00971 8 911 1320",
+      "context": "asnt gone thru? her number is 00971 8 911 1320"
+    },
+    {
+      "id": "holdout-0153",
+      "type": "PHONE",
+      "text": "00971 2 545 9873",
+      "context": " 1139 7925\nMoza bint Xiaoming,00971 2 545 9873,4123 5446 9261"
+    },
+    {
+      "id": "holdout-0157",
+      "type": "API_KEY",
+      "text": "P9Hh#jWMKEo!YbCc",
+      "context": " anthropic.Anthropic(api_key=\"P9Hh#jWMKEo!YbCc\")\n```"
+    },
+    {
+      "id": "holdout-0171",
+      "type": "PERSON",
+      "text": "Obaid Al Suwaidi",
+      "context": "Tell Obaid Al Suwaidi that build Python 3.13 passed"
+    },
+    {
+      "id": "holdout-0178",
+      "type": "PHONE",
+      "text": "00971 3 767 2673",
+      "context": "Moreno is out today. Calls to 00971 3 767 2673 go to Firdaus Al Suwaidi."
+    },
+    {
+      "id": "holdout-0180",
+      "type": "PERSON",
+      "text": "Hamad",
+      "context": "hey can u check why Hamad's refund hasnt gone thru? her"
+    },
+    {
+      "id": "holdout-0184",
+      "type": "PERSON",
+      "text": "Isabella",
+      "context": "| Name | Email |\n|---|---|\n| Isabella | agoh@gmail.com |\n| Izzati H"
+    },
+    {
+      "id": "holdout-0201",
+      "type": "PERSON",
+      "text": "Maitha",
+      "context": "Tell Maitha that build v5.16.0 passed and"
+    },
+    {
+      "id": "holdout-0208",
+      "type": "PERSON",
+      "text": "Charlotte",
+      "context": "Hi team, Charlotte is out today. Calls to +60 16"
+    },
+    {
+      "id": "holdout-0210",
+      "type": "PERSON",
+      "text": "Zayed Clarke",
+      "context": "hey can u check why Zayed Clarke's refund hasnt gone thru? her"
+    },
+    {
+      "id": "holdout-0212",
+      "type": "PERSON",
+      "text": "Obaid",
+      "context": "nto a sentence: {\"customer\": \"Obaid\", \"email\": \"yusof.r@finance.g"
+    },
+    {
+      "id": "holdout-0213",
+      "type": "PHONE",
+      "text": "00971 8 143 4339",
+      "context": "970-5768763-0\nValentina Novak,00971 8 143 4339,720205-12-3189"
+    },
+    {
+      "id": "holdout-0216",
+      "type": "PERSON",
+      "text": "Firdaus",
+      "context": "Firdaus asked whether we can push the"
+    },
+    {
+      "id": "holdout-0226",
+      "type": "PERSON",
+      "text": "Charlotte",
+      "context": "-361-28349-0 with the edition Charlotte recommended."
+    },
+    {
+      "id": "holdout-0231",
+      "type": "PERSON",
+      "text": "Zainab Mehta",
+      "context": "Tell Zainab Mehta that build Python 3.13 passed"
+    }
+  ],
+  "false_positives": [
+    {
+      "id": "holdout-0000",
+      "type": "PERSON",
+      "text": "Azlan Al Falasi's",
+      "context": "hey can u check why Azlan Al Falasi's refund hasnt gone thru? her n"
+    },
+    {
+      "id": "holdout-0004",
+      "type": "PERSON",
+      "text": "Name",
+      "context": "| Name | Email |\n|---|---|\n| Divya J"
+    },
+    {
+      "id": "holdout-0021",
+      "type": "PERSON",
+      "text": "Tell George Teo",
+      "context": "Tell George Teo that build v5.15.1 passed and"
+    },
+    {
+      "id": "holdout-0027",
+      "type": "PERSON",
+      "text": "Aadhaar",
+      "context": "My Aadhaar is 784-1971-1403141-8 and PAN"
+    },
+    {
+      "id": "holdout-0030",
+      "type": "PERSON",
+      "text": "Dmitri Saab's",
+      "context": "hey can u check why Dmitri Saab's refund hasnt gone thru? her n"
+    },
+    {
+      "id": "holdout-0034",
+      "type": "PERSON",
+      "text": "Name",
+      "context": "| Name | Email |\n|---|---|\n| Aisyah "
+    },
+    {
+      "id": "holdout-0051",
+      "type": "PERSON",
+      "text": "Tell Valentina Chua",
+      "context": "Tell Valentina Chua that build Python 3.13 passed"
+    },
+    {
+      "id": "holdout-0057",
+      "type": "PERSON",
+      "text": "Aadhaar",
+      "context": "My Aadhaar is 784-2004-0371818-0 and PAN"
+    },
+    {
+      "id": "holdout-0060",
+      "type": "PERSON",
+      "text": "Maitha Hao Bhat's",
+      "context": "hey can u check why Maitha Hao Bhat's refund hasnt gone thru? her n"
+    },
+    {
+      "id": "holdout-0064",
+      "type": "PERSON",
+      "text": "Name",
+      "context": "| Name | Email |\n|---|---|\n| Azlan M"
+    },
+    {
+      "id": "holdout-0081",
+      "type": "PERSON",
+      "text": "Tell Jia Azlan Rao",
+      "context": "Tell Jia Azlan Rao that build Python 3.8 passed "
+    },
+    {
+      "id": "holdout-0086",
+      "type": "PERSON",
+      "text": "Muscat",
+      "context": " 0050, castillo.n@uni.edu.my, Muscat"
+    },
+    {
+      "id": "holdout-0087",
+      "type": "PERSON",
+      "text": "Aadhaar",
+      "context": "My Aadhaar is 750523-14-6789 and PAN is "
+    },
+    {
+      "id": "holdout-0090",
+      "type": "PERSON",
+      "text": "Moza Firdaus Clarke's",
+      "context": "hey can u check why Moza Firdaus Clarke's refund hasnt gone thru? her n"
+    },
+    {
+      "id": "holdout-0094",
+      "type": "PERSON",
+      "text": "Name",
+      "context": "| Name | Email |\n|---|---|\n| Kofi Ha"
+    },
+    {
+      "id": "holdout-0111",
+      "type": "PERSON",
+      "text": "Tell Swathi Okafor",
+      "context": "Tell Swathi Okafor that build v1.20.4 passed and"
+    },
+    {
+      "id": "holdout-0117",
+      "type": "PERSON",
+      "text": "Aadhaar",
+      "context": "My Aadhaar is 760412-02-8609 and PAN is "
+    },
+    {
+      "id": "holdout-0120",
+      "type": "PERSON",
+      "text": "Yara Rao's",
+      "context": "hey can u check why Yara Rao's refund hasnt gone thru? her n"
+    },
+    {
+      "id": "holdout-0124",
+      "type": "PERSON",
+      "text": "Name",
+      "context": "| Name | Email |\n|---|---|\n| Kofi Yu"
+    },
+    {
+      "id": "holdout-0126",
+      "type": "PERSON",
+      "text": "Khoury",
+      "context": "Firdaus Khoury asked whether we can push the"
+    },
+    {
+      "id": "holdout-0141",
+      "type": "PERSON",
+      "text": "Tell Pooja Bhat",
+      "context": "Tell Pooja Bhat that build Python 3.10 passed"
+    },
+    {
+      "id": "holdout-0147",
+      "type": "PERSON",
+      "text": "Aadhaar",
+      "context": "My Aadhaar is 784-1996-4732740-4 and PAN"
+    },
+    {
+      "id": "holdout-0150",
+      "type": "PERSON",
+      "text": "Mateo Joshi's",
+      "context": "hey can u check why Mateo Joshi's refund hasnt gone thru? her n"
+    },
+    {
+      "id": "holdout-0154",
+      "type": "PERSON",
+      "text": "Name",
+      "context": "| Name | Email |\n|---|---|\n| Xiaomin"
+    },
+    {
+      "id": "holdout-0171",
+      "type": "PERSON",
+      "text": "Tell Obaid Al Suwaidi",
+      "context": "Tell Obaid Al Suwaidi that build Python 3.13 passed"
+    },
+    {
+      "id": "holdout-0177",
+      "type": "PERSON",
+      "text": "Aadhaar",
+      "context": "My Aadhaar is 5853 8478 0069 and PAN is "
+    },
+    {
+      "id": "holdout-0184",
+      "type": "PERSON",
+      "text": "Name",
+      "context": "| Name | Email |\n|---|---|\n| Isabell"
+    },
+    {
+      "id": "holdout-0201",
+      "type": "PERSON",
+      "text": "Tell Maitha",
+      "context": "Tell Maitha that build v5.16.0 passed and"
+    },
+    {
+      "id": "holdout-0207",
+      "type": "PERSON",
+      "text": "Aadhaar",
+      "context": "My Aadhaar is 532-25-8141 and PAN is pen"
+    },
+    {
+      "id": "holdout-0210",
+      "type": "PERSON",
+      "text": "Zayed Clarke's",
+      "context": "hey can u check why Zayed Clarke's refund hasnt gone thru? her n"
+    },
+    {
+      "id": "holdout-0214",
+      "type": "PERSON",
+      "text": "Name",
+      "context": "| Name | Email |\n|---|---|\n| Isabell"
+    },
+    {
+      "id": "holdout-0231",
+      "type": "PERSON",
+      "text": "Tell Zainab Mehta",
+      "context": "Tell Zainab Mehta that build Python 3.13 passed"
+    },
+    {
+      "id": "holdout-0236",
+      "type": "PERSON",
+      "text": "Al Ain",
+      "context": "59, obaid61@mail.example.org, Al Ain"
+    },
+    {
+      "id": "holdout-0237",
+      "type": "PERSON",
+      "text": "Aadhaar",
+      "context": "My Aadhaar is 6006 5866 4039 and PAN is "
+    }
+  ],
+  "run_note": "First and only run of the held-out set against the frozen rules/model (hashes in eval/FROZEN.json). Not tuned afterwards.",
+  "frozen_sha256": {
+    "promptshield/rules.py": "50adc18605d0ade3821ca8a1bc301d42bc46dcbe9008b6837d5864175851dd7a",
+    "promptshield/ner.py": "75ca36dcf06792e685cd204df429d8d647cc8a334adfd41f586ec6a237b5099c",
+    "promptshield/redactor.py": "cedcae29aa66d77400cf43faf000e96d273c6be24431c98dfd117f57d49ba75d",
+    "promptshield/model/person_tagger.json": "f70b9d0c6e2b430105ce968fbea177a40d26cac4f4d7761ffac5e006aade8310"
+  },
+  "holdout_data_sha256": "abd255633e4b3ebf6bad6e1f51ad3536fcb22d5cf6414bcfc6e208a9ee37e848"
+}

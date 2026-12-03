@@ -1,0 +1,148 @@
+{
+  "entities": 448,
+  "leaked": 22,
+  "leak_rate": 0.0491,
+  "leaks_by_type": {
+    "PERSON": 10,
+    "EMAIL": 0,
+    "PHONE": 4,
+    "CARD": 0,
+    "NATIONAL_ID": 0,
+    "API_KEY": 8
+  },
+  "missed_but_still_redacted": 15,
+  "leaked_examples": [
+    {
+      "id": "holdout-0028",
+      "type": "PERSON",
+      "text": "Patrick",
+      "context": "alls to +971-4-904-0313 go to Patrick."
+    },
+    {
+      "id": "holdout-0040",
+      "type": "PERSON",
+      "text": "Majid Subramanian",
+      "context": "I spoke to Majid Subramanian today, she said to email shai"
+    },
+    {
+      "id": "holdout-0048",
+      "type": "API_KEY",
+      "text": "nNSE#BRsvzf!C5hp",
+      "context": "The JWT nNSE#BRsvzf!C5hp expired. How do I refresh it "
+    },
+    {
+      "id": "holdout-0055",
+      "type": "API_KEY",
+      "text": "MSfW#YmYv2E!9297",
+      "context": "The GitLab token MSfW#YmYv2E!9297 is in our CI logs. Write the "
+    },
+    {
+      "id": "holdout-0059",
+      "type": "API_KEY",
+      "text": "xo4H#BILPqw!duWz",
+      "context": "password=xo4H#BILPqw!duWz is printed in the logs of Sal"
+    },
+    {
+      "id": "holdout-0085",
+      "type": "API_KEY",
+      "text": "6QCr#piebLV!AEp9",
+      "context": "The GitLab token 6QCr#piebLV!AEp9 is in our CI logs. Write the "
+    },
+    {
+      "id": "holdout-0108",
+      "type": "API_KEY",
+      "text": "27BJ#4zGCKz!1iZH",
+      "context": "The JWT 27BJ#4zGCKz!1iZH expired. How do I refresh it "
+    },
+    {
+      "id": "holdout-0115",
+      "type": "API_KEY",
+      "text": "b7LL#559zVV!VuQk",
+      "context": "The GitLab token b7LL#559zVV!VuQk is in our CI logs. Write the "
+    },
+    {
+      "id": "holdout-0122",
+      "type": "PERSON",
+      "text": "Patrick Ivanova",
+      "context": "nto a sentence: {\"customer\": \"Patrick Ivanova\", \"email\": \"rukhsana_rao@outl"
+    },
+    {
+      "id": "holdout-0126",
+      "type": "PERSON",
+      "text": "Firdaus Khoury",
+      "context": "Firdaus Khoury asked whether we can push the"
+    },
+    {
+      "id": "holdout-0138",
+      "type": "API_KEY",
+      "text": "fWow#U2iETr!P3A2",
+      "context": "The JWT fWow#U2iETr!P3A2 expired. How do I refresh it "
+    },
+    {
+      "id": "holdout-0150",
+      "type": "PHONE",
+      "text": "00971 8 911 1320",
+      "context": "asnt gone thru? her number is 00971 8 911 1320"
+    },
+    {
+      "id": "holdout-0153",
+      "type": "PHONE",
+      "text": "00971 2 545 9873",
+      "context": " 1139 7925\nMoza bint Xiaoming,00971 2 545 9873,4123 5446 9261"
+    },
+    {
+      "id": "holdout-0157",
+      "type": "API_KEY",
+      "text": "P9Hh#jWMKEo!YbCc",
+      "context": " anthropic.Anthropic(api_key=\"P9Hh#jWMKEo!YbCc\")\n```"
+    },
+    {
+      "id": "holdout-0178",
+      "type": "PHONE",
+      "text": "00971 3 767 2673",
+      "context": "Moreno is out today. Calls to 00971 3 767 2673 go to Firdaus Al Suwaidi."
+    },
+    {
+      "id": "holdout-0180",
+      "type": "PERSON",
+      "text": "Hamad",
+      "context": "hey can u check why Hamad's refund hasnt gone thru? her"
+    },
+    {
+      "id": "holdout-0184",
+      "type": "PERSON",
+      "text": "Isabella",
+      "context": "| Name | Email |\n|---|---|\n| Isabella | agoh@gmail.com |\n| Izzati H"
+    },
+    {
+      "id": "holdout-0208",
+      "type": "PERSON",
+      "text": "Charlotte",
+      "context": "Hi team, Charlotte is out today. Calls to +60 16"
+    },
+    {
+      "id": "holdout-0212",
+      "type": "PERSON",
+      "text": "Obaid",
+      "context": "nto a sentence: {\"customer\": \"Obaid\", \"email\": \"yusof.r@finance.g"
+    },
+    {
+      "id": "holdout-0213",
+      "type": "PHONE",
+      "text": "00971 8 143 4339",
+      "context": "970-5768763-0\nValentina Novak,00971 8 143 4339,720205-12-3189"
+    },
+    {
+      "id": "holdout-0216",
+      "type": "PERSON",
+      "text": "Firdaus",
+      "context": "Firdaus asked whether we can push the"
+    },
+    {
+      "id": "holdout-0226",
+      "type": "PERSON",
+      "text": "Charlotte",
+      "context": "-361-28349-0 with the edition Charlotte recommended."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "frozen_at_utc": "2026-12-03T09:51:59Z",
+  "note": "Detection rules and the name model were frozen here. The held-out set (scripts/make_holdout.py) was written after this point and run once.",
+  "sha256": {
+    "promptshield/rules.py": "50adc18605d0ade3821ca8a1bc301d42bc46dcbe9008b6837d5864175851dd7a",
+    "promptshield/ner.py": "75ca36dcf06792e685cd204df429d8d647cc8a334adfd41f586ec6a237b5099c",
+    "promptshield/redactor.py": "cedcae29aa66d77400cf43faf000e96d273c6be24431c98dfd117f57d49ba75d",
+    "promptshield/model/person_tagger.json": "f70b9d0c6e2b430105ce968fbea177a40d26cac4f4d7761ffac5e006aade8310"
+  }
+}
