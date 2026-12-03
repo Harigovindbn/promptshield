@@ -1,0 +1,65 @@
+:root{--bg:#f7f8fa;--card:#fff;--ink:#17202a;--muted:#5d6b7a;--line:#e3e7ec;--accent:#0f6e5c;--accent-soft:#e3f3ef;
+--bad:#b42318;--bad-soft:#fdecea;--warn-soft:#fff6e0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.top{background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+.brand{font-weight:700;font-size:18px;display:flex;gap:8px;align-items:center}
+.logo{color:var(--accent);font-size:20px}
+.gh{color:var(--accent);text-decoration:none;font-weight:600}
+.intro h1{font-size:28px;line-height:1.25;margin:28px 0 8px}
+.intro p{color:var(--muted);max-width:860px;margin:0 0 20px}
+code{background:#eef1f4;padding:1px 5px;border-radius:4px;font-size:.9em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;min-width:0}
+.card-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+h2{font-size:18px;margin:0}
+h3{font-size:15px;margin:18px 0 8px}
+.samples{display:flex;gap:6px;flex-wrap:wrap}
+.samples button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 11px;font-size:13px;cursor:pointer;color:var(--ink)}
+.samples button:hover{border-color:var(--accent);color:var(--accent)}
+textarea{width:100%;margin-top:12px;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font:14px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;resize:vertical;color:var(--ink)}
+.policy{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px}
+.prow{display:flex;justify-content:space-between;align-items:center;font-size:14px;border-bottom:1px dashed var(--line);padding:4px 0}
+.prow select{border:1px solid var(--line);border-radius:6px;padding:3px 6px;background:#fff;font-size:14px}
+.primary{margin-top:16px;width:100%;background:var(--accent);color:#fff;border:0;border-radius:8px;padding:11px;font-size:16px;font-weight:600;cursor:pointer}
+.primary:disabled{opacity:.6;cursor:default}
+.out{white-space:pre-wrap;word-break:break-word;background:#f9fafb;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:12px 0 0;font:14px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;min-height:64px}
+mark.ph{background:var(--accent-soft);color:var(--accent);border-radius:4px;padding:0 2px;font-weight:600}
+mark.ph-api_key,mark.ph-card,mark.ph-national_id{background:var(--warn-soft);color:#8a5a00}
+.blocked{color:var(--bad);font-weight:600}
+.pill{font-size:13px;font-weight:600;border-radius:999px;padding:3px 10px}
+.pill.ok{background:var(--accent-soft);color:var(--accent)}
+.pill.bad{background:var(--bad-soft);color:var(--bad)}
+.hidden{display:none}
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--muted);font-weight:600}
+.act{border-radius:4px;padding:1px 6px;font-weight:600}
+.act-mask{background:var(--accent-soft);color:var(--accent)}
+.act-block{background:var(--bad-soft);color:var(--bad)}
+.act-allow{background:#eef1f4;color:var(--muted)}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.results{margin-top:18px}
+.scores{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:10px}
+.stat{border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat .v{font-size:26px;font-weight:700;color:var(--accent)}
+.stat .l{font-weight:600;font-size:14px}
+.stat .s{color:var(--muted);font-size:12px}
+.full{grid-column:1/-1;margin:4px 0 0}
+.foot{color:var(--muted);font-size:13px;padding:22px 20px 34px}
+.foot a{color:var(--accent)}
+.sr{position:absolute;left:-9999px}
+@media (max-width:860px){
+  .grid{grid-template-columns:1fr}
+  .scores{grid-template-columns:1fr 1fr}
+  .intro h1{font-size:22px}
+}
+@media (max-width:420px){
+  .wrap{padding:0 16px}
+  .policy{grid-template-columns:1fr}
+  .card{padding:16px}
+}
