@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install fastapi httpx uvicorn pytest
+      - run: python -m pytest -q
+      - name: Evaluate (dev and held-out)
+        run: |
+          python scripts/make_data.py
+          python scripts/make_holdout.py
+          python -m promptshield eval data/dev.jsonl
+          python -m promptshield eval data/holdout.jsonl
+      - name: CLI smoke test
+        run: python -m promptshield redact "Email Sara Khan at sara.khan@example.com"
