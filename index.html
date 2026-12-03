@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PromptShield demo</title>
+<meta name="description" content="Remove personal data and secrets from LLM prompts before they leave your company. Runs in your browser.">
+<link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><span class="logo" aria-hidden="true">&#9711;</span> PromptShield</div>
+    <a class="gh" href="https://github.com/Harigovindbn/promptshield">GitHub</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <h1>Strip personal data and secrets from LLM prompts before they leave your company</h1>
+    <p>Names, emails, phone numbers, card numbers, national IDs and API keys are swapped for placeholders like
+      <code>&lt;PERSON_1&gt;</code>. The LLM never sees them; the reply is restored on the way back.
+      This demo runs the real Python engine <strong>inside your browser</strong> (Pyodide): your text is not sent anywhere.</p>
+  </section>
+
+  <div class="grid">
+    <section class="card">
+      <div class="card-head">
+        <h2>1. Your prompt</h2>
+        <div class="samples" role="group" aria-label="Sample prompts">
+          <button type="button" data-sample="0">Customer email</button>
+          <button type="button" data-sample="1">KYC check</button>
+          <button type="button" data-sample="2">Leaked key</button>
+        </div>
+      </div>
+      <label class="sr" for="prompt">Prompt</label>
+      <textarea id="prompt" rows="9" spellcheck="false"></textarea>
+
+      <h3>Policy</h3>
+      <div id="policy" class="policy"></div>
+
+      <button id="run" class="primary" type="button" disabled>Loading engine…</button>
+      <p id="status" class="muted small">Downloading Python runtime (about 10 MB, first visit only)…</p>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>2. What the LLM receives</h2>
+        <span id="verdict" class="pill hidden"></span>
+      </div>
+      <pre id="redacted" class="out" aria-live="polite">—</pre>
+
+      <h3>3. What your app gets back <span class="muted small">(simulated LLM reply, placeholders restored)</span></h3>
+      <pre id="restored" class="out">—</pre>
+
+      <h3>Audit log entry <span class="muted small">(type, action, keyed fingerprint; never the value)</span></h3>
+      <div class="table-wrap">
+        <table id="findings">
+          <thead><tr><th>Type</th><th>Placeholder</th><th>Action</th><th>Detector</th><th>Fingerprint</th></tr></thead>
+          <tbody><tr><td colspan="5" class="muted">Run a prompt to see findings.</td></tr></tbody>
+        </table>
+      </div>
+      <p id="latency" class="muted small"></p>
+    </section>
+  </div>
+
+  <section class="card results">
+    <h2>How accurate is it?</h2>
+    <p class="muted small">Measured on synthetic, hand-designed prompts. The held-out set was written after the rules and model were frozen and run once.
+      Numbers are loaded from <code>eval/*.json</code> in the repository.</p>
+    <div id="scores" class="scores"></div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  Built by Harigovind B Nair with Claude as a coding partner ·
+  <a href="https://www.linkedin.com/in/harigovind-balan-nair-7b99b0373">LinkedIn</a> ·
+  <a href="https://github.com/Harigovindbn/promptshield">Source (MIT)</a>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
+<script src="web/app.js"></script>
+</body>
+</html>
