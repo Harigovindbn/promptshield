@@ -1,0 +1,8 @@
+{
+  "note": "SHA-256 of the generated datasets (LF line endings). The files are not committed because they contain synthetic look-alike API tokens that GitHub push protection blocks; scripts/make_data.py and scripts/make_holdout.py regenerate them byte for byte.",
+  "sha256": {
+    "data/train.jsonl": "66ca65061c71381aead3cd2e50d2422ce35651b0c157a484d4ec935055f4c3b7",
+    "data/dev.jsonl": "dedbbdf9076996aebb3eedf07cb8a9070710386bdde25e9cb56da76c797d01fe",
+    "data/holdout.jsonl": "abd255633e4b3ebf6bad6e1f51ad3536fcb22d5cf6414bcfc6e208a9ee37e848"
+  }
+}
